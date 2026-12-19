@@ -248,5 +248,3 @@ The browser-enabled suite passed all 37 tests in 2.818 seconds on Windows. For t
 - [Tavily Search best practices](https://docs.tavily.com/documentation/best-practices/best-practices-search)
 
 The list prices and model support were checked against provider documentation on 19 December 2026; reconfirm in the console before use.
-#   L e a d L e n s - A I  
- 
