@@ -1,0 +1,285 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "ok",
+    "company_overview": "Postman is an API platform for building and using APIs. It simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+    "target_audience": "Developers and teams building and consuming APIs",
+    "contact_points": [
+      {
+        "email": "help@postman.com",
+        "source_url": "https://www.postman.com/pricing/get-started-postman-plans",
+        "evidence": "help@postman.com"
+      },
+      {
+        "email": "info-jp@postman.com",
+        "source_url": "https://www.postman.com/company/contact-us",
+        "evidence": "info-jp@postman.com"
+      },
+      {
+        "email": "info@postman.com",
+        "source_url": "https://www.postman.com/company/contact-us",
+        "evidence": "info@postman.com"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO and co‑founder",
+        "source_url": "https://www.postman.com/company/about-postman",
+        "evidence": "Your browser does not support the video tag.\nThe founders\nPostman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process. As the tool's usage quickly exploded, Abhinav recruited two of his former colleagues, Ankit Sobti and Abhijit Kane, to help him create Postman, Inc. Postman is now the world's leading API platform, and the three founders still lead the company to this day.",
+        "linkedin_url": null,
+        "linkedin_source_url": null,
+        "linkedin_evidence": null
+      }
+    ],
+    "confidence_score": 0.9,
+    "confidence_breakdown": {
+      "overview": 0.25,
+      "target_audience": 0.2,
+      "public_contacts": 0.15,
+      "leadership": 0.2,
+      "linkedin": 0.0,
+      "source_coverage": 0.1
+    },
+    "evidence": {
+      "company_overview": {
+        "value": "Postman is an API platform for building and using APIs. It simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+        "source_url": "https://www.postman.com/company/about-postman",
+        "evidence": "Skip to main content\nAbout Postman\nPostman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster."
+      },
+      "target_audience": {
+        "value": "Developers and teams building and consuming APIs",
+        "source_url": "https://www.postman.com/company/about-postman",
+        "evidence": "Skip to main content\nAbout Postman\nPostman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster."
+      }
+    },
+    "sources": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman",
+      "https://www.postman.com/company/contact-sales",
+      "https://www.postman.com/company/contact-us",
+      "https://www.postman.com/company/press-media",
+      "https://www.postman.com/lp/api-first-company",
+      "https://www.postman.com/pricing",
+      "https://www.postman.com/pricing/get-started-postman-plans",
+      "https://www.postman.com/product"
+    ],
+    "issues": [],
+    "metrics": {
+      "pages_attempted": 9,
+      "pages_retrieved": 9,
+      "extraction_passes": 1,
+      "recovery_used": false,
+      "raw_html_chars": 3978336,
+      "clean_text_chars": 35373,
+      "context_chars": 14452,
+      "context_character_reduction_pct": 99.64,
+      "context_pages": 9,
+      "context_snippets": 58,
+      "linkedin_coverage_fraction": 0.0,
+      "elapsed_seconds": 40.25,
+      "usage_complete": true
+    },
+    "usage": {
+      "api_calls": 1,
+      "prompt_tokens": 4301,
+      "completion_tokens": 574,
+      "responses_with_usage": 1,
+      "estimated_llm_cost_usd": 0.00182687,
+      "search_calls": 1
+    }
+  },
+  {
+    "domain": "supabase.com",
+    "status": "ok",
+    "company_overview": "Supabase is the Postgres Development Platform that provides a full Postgres database with authentication, instant APIs, realtime, functions, storage and vector embeddings. It enables developers to build production‑grade applications quickly.",
+    "target_audience": "developers building applications",
+    "contact_points": [
+      {
+        "email": "help-events@supabase.com",
+        "source_url": "https://supabase.com/contact-us",
+        "evidence": "help-events@supabase.com"
+      },
+      {
+        "email": "legal@supabase.com",
+        "source_url": "https://supabase.com/contact-us",
+        "evidence": "legal@supabase.com"
+      },
+      {
+        "email": "privacy@supabase.com",
+        "source_url": "https://supabase.com/contact-us",
+        "evidence": "privacy@supabase.com"
+      },
+      {
+        "email": "security@supabase.com",
+        "source_url": "https://supabase.com/contact-us",
+        "evidence": "security@supabase.com"
+      }
+    ],
+    "leadership": [],
+    "confidence_score": 0.7,
+    "confidence_breakdown": {
+      "overview": 0.25,
+      "target_audience": 0.2,
+      "public_contacts": 0.15,
+      "leadership": 0.0,
+      "linkedin": 0.0,
+      "source_coverage": 0.1
+    },
+    "evidence": {
+      "company_overview": {
+        "value": "Supabase is the Postgres Development Platform that provides a full Postgres database with authentication, instant APIs, realtime, functions, storage and vector embeddings. It enables developers to build production‑grade applications quickly.",
+        "source_url": "https://supabase.com/",
+        "evidence": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.\nSkip to content\nPostgres Database"
+      },
+      "target_audience": {
+        "value": "developers building applications",
+        "source_url": "https://supabase.com/",
+        "evidence": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.\nSkip to content\nPostgres Database"
+      }
+    },
+    "sources": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/support",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/storage",
+      "https://supabase.com/pricing",
+      "https://supabase.com/customers"
+    ],
+    "issues": [
+      {
+        "stage": "crawl",
+        "url": "https://supabase.com/team",
+        "reason": "HTTP 404"
+      }
+    ],
+    "metrics": {
+      "pages_attempted": 9,
+      "pages_retrieved": 8,
+      "extraction_passes": 2,
+      "recovery_used": true,
+      "raw_html_chars": 2103816,
+      "clean_text_chars": 29304,
+      "context_chars": 14494,
+      "context_character_reduction_pct": 99.31,
+      "context_pages": 8,
+      "context_snippets": 93,
+      "recovery_context_chars": 9994,
+      "recovery_context_snippets": 75,
+      "linkedin_coverage_fraction": 0,
+      "elapsed_seconds": 55.98,
+      "usage_complete": true
+    },
+    "usage": {
+      "api_calls": 2,
+      "prompt_tokens": 7892,
+      "completion_tokens": 599,
+      "responses_with_usage": 2,
+      "estimated_llm_cost_usd": 0.00302965,
+      "search_calls": 2
+    }
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "ok",
+    "company_overview": "Vapi is a platform for developers creating conversational voice AI. It enables building, testing, and deploying advanced voice AI agents quickly.",
+    "target_audience": "Developers building voice AI agents",
+    "contact_points": [],
+    "leadership": [
+      {
+        "name": "Nikhil Gupta",
+        "role": "Co-founder and CTO",
+        "source_url": "https://vapi.ai/blog/enhanced-security",
+        "evidence": "That's why today, Vapi is excited to unveil Enhanced Security Mode, the most secure and quietest audio privacy layer ever deployed in an enterprise voice AI platform.\nThe engineering problem\nNikhil Gupta, Vapi's Co-founder and CTO, has a unique perspective on some of the challenges that made creating this feature especially complex:",
+        "linkedin_url": null,
+        "linkedin_source_url": null,
+        "linkedin_evidence": null
+      },
+      {
+        "name": "Jordan Dearsley",
+        "role": "CEO",
+        "source_url": "https://vapi.ai/blog/vapicon-2026-round-up-recordings",
+        "evidence": "1,200 builders packed Fort Mason in San Francisco on November 11 and 12 for VapiCon 2026. Our CEO, Jordan Dearsley, announced new products on stage, including Agent Loop , a new harness built on Vapi that builds your voice agent, scores every call against your business goal, and keeps improving it on its own. Additionally, customers shared lessons from the voice deployments they run in production, and the people building the models underneath talked about where voice is headed. Here’s what happened during two action-packed days at VapiCon.",
+        "linkedin_url": null,
+        "linkedin_source_url": null,
+        "linkedin_evidence": null
+      }
+    ],
+    "confidence_score": 0.75,
+    "confidence_breakdown": {
+      "overview": 0.25,
+      "target_audience": 0.2,
+      "public_contacts": 0.0,
+      "leadership": 0.2,
+      "linkedin": 0.0,
+      "source_coverage": 0.1
+    },
+    "evidence": {
+      "company_overview": {
+        "value": "Vapi is a platform for developers creating conversational voice AI. It enables building, testing, and deploying advanced voice AI agents quickly.",
+        "source_url": "https://vapi.ai/",
+        "evidence": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.\nSkip to main content\nRecursive self-improvement is here. Get early access to Agent Loop Join the waitlist"
+      },
+      "target_audience": {
+        "value": "Developers building voice AI agents",
+        "source_url": "https://vapi.ai/",
+        "evidence": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI.\nSkip to main content\nRecursive self-improvement is here. Get early access to Agent Loop Join the waitlist"
+      }
+    },
+    "sources": [
+      "https://vapi.ai/",
+      "https://vapi.ai/sales",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/platform",
+      "https://vapi.ai/customers",
+      "https://vapi.ai/blog/enhanced-security",
+      "https://vapi.ai/blog/the-frontier-voice-ai-summit-is-back-heres-whos-coming",
+      "https://vapi.ai/blog/vapicon-2026-round-up-recordings"
+    ],
+    "issues": [
+      {
+        "stage": "crawl",
+        "url": "https://vapi.ai/about",
+        "reason": "HTTP 404"
+      },
+      {
+        "stage": "crawl",
+        "url": "https://vapi.ai/team",
+        "reason": "HTTP 404"
+      },
+      {
+        "stage": "crawl",
+        "url": "https://vapi.ai/company",
+        "reason": "HTTP 404"
+      }
+    ],
+    "metrics": {
+      "pages_attempted": 11,
+      "pages_retrieved": 8,
+      "extraction_passes": 2,
+      "recovery_used": true,
+      "raw_html_chars": 4841192,
+      "clean_text_chars": 14162,
+      "context_chars": 14476,
+      "context_character_reduction_pct": 99.7,
+      "context_pages": 5,
+      "context_snippets": 83,
+      "supplementary_pages": 3,
+      "recovery_context_chars": 9994,
+      "recovery_context_snippets": 26,
+      "linkedin_coverage_fraction": 0.0,
+      "elapsed_seconds": 61.99,
+      "usage_complete": false
+    },
+    "usage": {
+      "api_calls": 3,
+      "prompt_tokens": 7472,
+      "completion_tokens": 565,
+      "responses_with_usage": 2,
+      "estimated_llm_cost_usd": 0.00286691,
+      "search_calls": 3
+    }
+  }
+]

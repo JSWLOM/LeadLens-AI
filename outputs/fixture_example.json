@@ -1,0 +1,74 @@
+[
+  {
+    "domain": "example.com",
+    "status": "ok",
+    "company_overview": "Example builds database software. It runs cloud databases.",
+    "target_audience": "Software developers",
+    "contact_points": [
+      {
+        "email": "hello@example.com",
+        "source_url": "https://example.com/about",
+        "evidence": "hello@example.com"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Ada Example",
+        "role": "Founder and CEO",
+        "source_url": "https://example.com/about",
+        "evidence": "Example builds database software for developers. It runs cloud databases.\nAda Example is Founder and CEO.",
+        "linkedin_url": "https://www.linkedin.com/in/ada-example",
+        "linkedin_source_url": "https://example.com/about",
+        "linkedin_evidence": "Ada Example"
+      }
+    ],
+    "confidence_score": 0.9333,
+    "confidence_breakdown": {
+      "overview": 0.25,
+      "target_audience": 0.2,
+      "public_contacts": 0.15,
+      "leadership": 0.2,
+      "linkedin": 0.1,
+      "source_coverage": 0.0333
+    },
+    "evidence": {
+      "company_overview": {
+        "value": "Example builds database software. It runs cloud databases.",
+        "source_url": "https://example.com/about",
+        "evidence": "Example builds database software for developers. It runs cloud databases.\nAda Example is Founder and CEO."
+      },
+      "target_audience": {
+        "value": "Software developers",
+        "source_url": "https://example.com/about",
+        "evidence": "Example builds database software for developers. It runs cloud databases.\nAda Example is Founder and CEO."
+      }
+    },
+    "sources": [
+      "https://example.com/about"
+    ],
+    "issues": [],
+    "metrics": {
+      "pages_attempted": 1,
+      "pages_retrieved": 1,
+      "extraction_passes": 1,
+      "recovery_used": false,
+      "raw_html_chars": 20000,
+      "clean_text_chars": 105,
+      "context_chars": 359,
+      "context_character_reduction_pct": 98.2,
+      "context_pages": 1,
+      "context_snippets": 1,
+      "linkedin_coverage_fraction": 1.0,
+      "elapsed_seconds": 0.0,
+      "usage_complete": true
+    },
+    "usage": {
+      "api_calls": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "responses_with_usage": 0,
+      "estimated_llm_cost_usd": 0.0,
+      "search_calls": 0
+    }
+  }
+]
